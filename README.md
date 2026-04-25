@@ -26,24 +26,6 @@ A freelance services marketplace built with HTML/CSS/JS frontend and Node.js/Exp
 | GET | /api/saved | Get all saved services |
 | GET | /api/hired | Get all hired services |
 
-## Setup Instructions
-
-1. Clone the repository
-```
-git clone https://github.com/yourusername/FreelanceHub-FullStack.git
-cd FreelanceHub-FullStack
-```
-
-2. Install dependencies
-```
-npm install
-```
-
-3. Start the server
-```
-npm start
-```
-
 4. Open your browser and go to `http://localhost:3000`
 
 ## Project Structure
